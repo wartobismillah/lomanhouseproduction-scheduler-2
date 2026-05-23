@@ -32,7 +32,7 @@
 }}
 .app{max-width:980px;margin:0 auto;padding:0 1rem 4rem}
 
-/* â Header â */
+/* ─ Header ─ */
 .header{display:flex;align-items:center;gap:10px;padding:.9rem 0;margin-bottom:1.25rem;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:30}
 .logo-box{width:34px;height:34px;background:var(--red);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .logo-box svg{width:20px;height:20px;fill:#fff}
@@ -40,7 +40,7 @@
 .logo-text p{font-size:11px;color:var(--t3)}
 .hdr-r{margin-left:auto;display:flex;align-items:center;gap:6px}
 
-/* â Buttons â */
+/* ─ Buttons ─ */
 .btn{display:inline-flex;align-items:center;gap:5px;padding:7px 14px;font-size:13px;font-weight:500;border-radius:var(--r2);border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;transition:all .15s;white-space:nowrap;box-shadow:var(--sh)}
 .btn:hover{background:var(--hover);border-color:var(--border2)}
 .btn:active{transform:scale(.98)}
@@ -54,7 +54,7 @@
 .btn-ghost{background:transparent;border-color:transparent;box-shadow:none}
 .btn-ghost:hover{background:var(--hover);border-color:var(--border)}
 
-/* â Channel bar â */
+/* ─ Channel bar ─ */
 .ch-bar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--card);border:1px solid var(--border);border-radius:var(--r);margin-bottom:1.25rem;flex-wrap:wrap;box-shadow:var(--sh)}
 .ch-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--t3);white-space:nowrap}
 .ch-chips{display:flex;gap:5px;flex-wrap:wrap;flex:1}
@@ -66,26 +66,26 @@
 .btn-add-ch{padding:5px 10px;font-size:12px;border-radius:20px;border:1.5px dashed var(--border2);cursor:pointer;background:transparent;color:var(--t3);transition:all .15s}
 .btn-add-ch:hover{border-color:var(--red);color:var(--red)}
 
-/* â Stats â */
+/* ─ Stats ─ */
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-bottom:1.25rem}
 .stat{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:13px 15px;box-shadow:var(--sh)}
 .stat-n{font-size:26px;font-weight:800;line-height:1}
 .stat-l{font-size:10px;color:var(--t3);margin-top:3px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .c-green{color:var(--green)}.c-orange{color:var(--orange)}.c-blue{color:var(--blue)}.c-purple{color:var(--purple)}
 
-/* â Tabs â */
+/* ─ Tabs ─ */
 .tabs{display:flex;margin-bottom:1.25rem;border-bottom:1px solid var(--border)}
 .tab{padding:9px 18px;font-size:13px;font-weight:600;cursor:pointer;color:var(--t3);border-bottom:2.5px solid transparent;margin-bottom:-1px;transition:all .15s;background:none;border-top:none;border-left:none;border-right:none}
 .tab:hover{color:var(--text)}
 .tab.active{color:var(--red);border-bottom-color:var(--red)}
 
-/* â Filters â */
+/* ─ Filters ─ */
 .filters{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
 .chip{padding:5px 12px;font-size:12px;border-radius:20px;border:1px solid var(--border);cursor:pointer;background:transparent;color:var(--t2);transition:all .15s;font-weight:500}
 .chip:hover{border-color:var(--red);color:var(--red)}
 .chip.active{background:var(--red-bg);border-color:var(--red);color:var(--red);font-weight:700}
 
-/* â Video row (per-video tab) â */
+/* ─ Video row (per-video tab) ─ */
 .vlist{display:flex;flex-direction:column;gap:6px}
 .vrow{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:11px 14px;background:var(--card);border:1px solid var(--border);border-radius:var(--r2);transition:all .15s}
 .vrow:hover{border-color:var(--border2);box-shadow:var(--sh)}
@@ -110,7 +110,7 @@
 .ipanel input:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(255,0,0,.1)}
 .tz-hint{font-size:10px;color:var(--t3);margin-top:3px}
 
-/* â BULK SCHEDULER â */
+/* ─ BULK SCHEDULER ─ */
 .bulk-wrap{display:grid;grid-template-columns:340px 1fr;gap:16px;align-items:start}
 @media(max-width:700px){.bulk-wrap{grid-template-columns:1fr}}
 
@@ -243,20 +243,20 @@
 <div id="toasts"></div>
 
 <script>
-/* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
-   âï¸  KONFIGURASI â edit bagian ini, lalu push ke GitHub
-   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+/* ═══════════════════════════════════════════════════════════
+   ✏️  KONFIGURASI — edit bagian ini, lalu push ke GitHub
+   ═══════════════════════════════════════════════════════════ */
 var CONFIG = {
   clientIds: [
-    '955110688055-jj08d8dkkii6dv3qts8je2r4084hv5o4.apps.googleusercontent.com',   // Client ID #1 (utama)
-    '667127442845-0mm7jpdgppr8tedhcucd14nhcrinnvfb.apps.googleusercontent.com',   // Client ID #2 (cadangan)
+    '667127442845-0mm7jpdgppr8tedhcucd14nhcrinnvfb.apps.googleusercontent.com',   // Client ID #1 (utama)
+    '955110688055-jj08d8dkkii6dv3qts8je2r4084hv5o4.apps.googleusercontent.com',   // Client ID #2 (cadangan)
     '',   // Client ID #3 (cadangan)
   ],
   channels: [
     { name: 'utama', color: '#FF0000' }
   ]
 };
-/* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+/* ═══════════════════════════════════════════════════════════ */
 
 // Helper: ambil semua client ID yang valid
 function getClientIds(){
@@ -349,7 +349,7 @@ function toast(msg,type){
   setTimeout(function(){el.style.transition='all .3s';el.style.opacity='0';el.style.transform='translateY(8px)';setTimeout(function(){el.remove()},320)},3200);
 }
 
-/* â GIS / API â */
+/* ─ GIS / API ─ */
 function loadGIS(){
   return new Promise(function(res,rej){
     if(window.google&&window.google.accounts){res();return;}
@@ -498,9 +498,9 @@ async function fetchVideos(){
     toast(videos.length+' video dimuat','ok');
   }catch(e){
     var msg=e.message||'';
-    if(msg.includes('403'))msg='Akses ditolak â pastikan YouTube Data API v3 aktif';
-    else if(msg.includes('401'))msg='Token tidak valid â coba Sign In ulang';
-    else if(msg.includes('quota'))msg='Quota API habis â coba lagi besok atau ganti Client ID';
+    if(msg.includes('403'))msg='Akses ditolak — pastikan YouTube Data API v3 aktif';
+    else if(msg.includes('401'))msg='Token tidak valid — coba Sign In ulang';
+    else if(msg.includes('quota'))msg='Quota API habis — coba lagi besok atau ganti Client ID';
     toast('Gagal: '+msg,'err');
     A.step='pick_channel';render();
   }
@@ -520,7 +520,7 @@ async function apiUnset(videoId){
   var d=await r.json();if(d.error)throw new Error(d.error.message);
 }
 
-/* â Per-video actions â */
+/* ─ Per-video actions ─ */
 async function doSchedule(vid){
   var date=val('d-'+vid),time=val('t-'+vid)||'10:00';
   if(!date){toast('Pilih tanggal dulu','err');return;}
@@ -529,7 +529,7 @@ async function doSchedule(vid){
     var pub=localToUTC(date,time);
     await apiSet(vid,pub);
     A.scheduled[vid]=pub;saveSched();A.openPanel=null;
-    toast('â Dijadwalkan: '+fmtDate(pub),'ok');render();
+    toast('✓ Dijadwalkan: '+fmtDate(pub),'ok');render();
   }catch(e){toast('Gagal: '+e.message,'err');if(btn){btn.disabled=false;btn.textContent='Simpan';}}
 }
 async function doUnschedule(vid){
@@ -538,7 +538,7 @@ async function doUnschedule(vid){
 }
 function openPanel(id){A.openPanel=(A.openPanel===id?null:id);render();}
 
-/* â Bulk actions â */
+/* ─ Bulk actions ─ */
 function getBulkPreview(){
   var b=A.bulk,sel=b.selected,time=val('b-time')||b.time;
   var result=[];
@@ -580,7 +580,7 @@ async function applyBulk(){
     }catch(e){fail++;}
   }
   saveSched();
-  if(fail===0)toast('â '+ok+' video berhasil dijadwalkan!','ok');
+  if(fail===0)toast('✓ '+ok+' video berhasil dijadwalkan!','ok');
   else toast(ok+' berhasil, '+fail+' gagal','inf');
   if(btn){btn.disabled=false;btn.textContent='Terapkan Jadwal';}
   render();
@@ -618,7 +618,7 @@ function setMode(m){
   A.bulk.mode=m;render();
 }
 
-/* â Misc â */
+/* ─ Misc ─ */
 function hideVideo(id){A.hidden[id]=true;saveHidden();render();}
 function unhideVideo(id){delete A.hidden[id];saveHidden();render();}
 function signOut(){A.token='';A.videos=[];A.scheduled={};A.hidden={};A.step='setup';A.active=null;A.ytChannels=[];A.ytSelectedChannel=null;render();toast('Signed out','inf');}
@@ -674,8 +674,8 @@ function getFiltered(){
 function getThumb(v){var t=v.snippet&&v.snippet.thumbnails;return t&&(t.medium||t.default);}
 function getTitle(v){return(v.snippet&&v.snippet.title)||'Untitled'}
 
-/* â RENDER â */
-/* ââ GitHub self-update ââ */
+/* ─ RENDER ─ */
+/* ── GitHub self-update ── */
 function ghGet(key){return localStorage.getItem('gh_'+key)||''}
 function ghSet(key,val){localStorage.setItem('gh_'+key,val)}
 
@@ -742,7 +742,7 @@ async function saveConfigToGitHub(){
     var rd=await r.json();
     if(!r.ok)throw new Error(rd.message||'GitHub error '+r.status);
 
-    toast('â Berhasil disimpan ke GitHub!','ok');
+    toast('✓ Berhasil disimpan ke GitHub!','ok');
     A.modal=null;
     // Reload after short delay so GitHub Pages can deploy
     setTimeout(function(){
@@ -762,7 +762,7 @@ function addChConfigRow(){
   row.style.cssText='display:flex;gap:8px;align-items:center;margin-bottom:6px';
   row.innerHTML='<input class="ch-cfg-name" type="text" placeholder="Nama channel baru" style="flex:1;padding:7px 9px;font-size:13px;border:1px solid var(--border2);border-radius:var(--r2);background:var(--card);color:var(--text)">'+
     '<input class="ch-cfg-color" type="color" value="#FF0000" style="width:36px;height:34px;border:1px solid var(--border2);border-radius:var(--r2);cursor:pointer;padding:2px">'+
-    '<button onclick="this.parentNode.remove()" style="width:28px;height:28px;border:1px solid var(--border2);border-radius:4px;background:transparent;cursor:pointer;color:var(--t3);font-size:16px">Ã</button>';
+    '<button onclick="this.parentNode.remove()" style="width:28px;height:28px;border:1px solid var(--border2);border-radius:4px;background:transparent;cursor:pointer;color:var(--t3);font-size:16px">×</button>';
   l.appendChild(row);
 }
 
@@ -777,13 +777,13 @@ function renderCfgModal(){
     return'<div class="ch-cfg-row" style="display:flex;gap:8px;align-items:center;margin-bottom:6px">'+
       '<input class="ch-cfg-name" type="text" placeholder="Nama channel '+(i+1)+'" value="'+esc(c.name)+'" style="flex:1;padding:7px 9px;font-size:13px;border:1px solid var(--border2);border-radius:var(--r2);background:var(--card);color:var(--text)">'+
       '<input class="ch-cfg-color" type="color" value="'+esc(c.color||'#FF0000')+'" style="width:36px;height:34px;border:1px solid var(--border2);border-radius:var(--r2);cursor:pointer;padding:2px">'+
-      '<button onclick="this.closest(\'.ch-cfg-row\').remove()" style="width:28px;height:28px;border:1px solid var(--border2);border-radius:4px;background:transparent;cursor:pointer;color:var(--t3);font-size:16px;display:flex;align-items:center;justify-content:center">Ã</button>'+
+      '<button onclick="this.closest(\'.ch-cfg-row\').remove()" style="width:28px;height:28px;border:1px solid var(--border2);border-radius:4px;background:transparent;cursor:pointer;color:var(--t3);font-size:16px;display:flex;align-items:center;justify-content:center">×</button>'+
     '</div>';
   }).join('');
 
   return'<div class="overlay" onclick="if(event.target===this){A.modal=null;render()}">'+
   '<div class="modal" style="width:480px">'+
-    '<h3>âï¸ Simpan Config ke GitHub</h3>'+
+    '<h3>⚙️ Simpan Config ke GitHub</h3>'+
     '<div class="info-blue" style="margin-bottom:14px;font-size:12px">'+
       'Config (Client ID + channel) akan disimpan langsung ke file <code>index.html</code> di repo GitHub-mu. '+
       'GitHub Token hanya disimpan di browser ini, <b>tidak</b> masuk ke file GitHub.'+
@@ -793,7 +793,7 @@ function renderCfgModal(){
       '<div class="fg" style="margin:0"><label>GitHub Repo</label>'+
         '<input id="cfg-repo" type="text" placeholder="username/repo-name" value="'+esc(repo)+'"></div>'+
       '<div class="fg" style="margin:0"><label>Personal Access Token '+
-        '<a href="https://github.com/settings/tokens/new?scopes=contents&description=YT+Scheduler" target="_blank" style="color:var(--blue);font-size:10px;font-weight:400">Buat token â</a></label>'+
+        '<a href="https://github.com/settings/tokens/new?scopes=contents&description=YT+Scheduler" target="_blank" style="color:var(--blue);font-size:10px;font-weight:400">Buat token →</a></label>'+
         '<input id="cfg-token" type="password" placeholder="ghp_xxxxxxxxxxxx" value="'+esc(token)+'"></div>'+
     '</div>'+
 
@@ -807,7 +807,7 @@ function renderCfgModal(){
 
     '<div class="modal-footer">'+
       '<button class="btn btn-sm" onclick="A.modal=null;render()">Batal</button>'+
-      '<button class="btn btn-red btn-sm" id="btn-save-cfg" onclick="saveConfigToGitHub()">ð¾ Simpan ke GitHub</button>'+
+      '<button class="btn btn-red btn-sm" id="btn-save-cfg" onclick="saveConfigToGitHub()">💾 Simpan ke GitHub</button>'+
     '</div>'+
   '</div></div>';
 }
@@ -815,24 +815,24 @@ function renderCfgModal(){
 function tokenRemainingLabel(){
   if(!A.tokenExpiry)return'';
   var ms=A.tokenExpiry-Date.now();
-  if(ms<=0)return'<span style="color:var(--red);font-size:11px;font-weight:700;padding:2px 7px;background:var(--red-bg);border-radius:4px">â  Expired</span>';
+  if(ms<=0)return'<span style="color:var(--red);font-size:11px;font-weight:700;padding:2px 7px;background:var(--red-bg);border-radius:4px">⚠ Expired</span>';
   var m=Math.floor(ms/60000);
   var color=m<10?'var(--red)':(m<30?'var(--orange)':'var(--green)');
   var bg=m<10?'var(--red-bg)':(m<30?'var(--orange-bg)':'var(--green-bg)');
-  return'<span style="font-size:11px;font-weight:700;color:'+color+';padding:2px 7px;background:'+bg+';border-radius:4px">â± '+m+' mnt</span>';
+  return'<span style="font-size:11px;font-weight:700;color:'+color+';padding:2px 7px;background:'+bg+';border-radius:4px">⏱ '+m+' mnt</span>';
 }
 
 function renderHeader(){
   var r=$('hdr-r');if(!r)return;
-  var cfgBtn='<button class="btn btn-sm btn-ghost" onclick="A.modal=\'cfg\';render()" title="Simpan config ke GitHub">âï¸ Config</button>';
+  var cfgBtn='<button class="btn btn-sm btn-ghost" onclick="A.modal=\'cfg\';render()" title="Simpan config ke GitHub">⚙️ Config</button>';
   if(A.step==='dashboard'){
     var ids=getClientIds();
     var cidInfo=ids.length>1?'<span style="font-size:10px;color:var(--t3);padding:2px 6px;border:1px solid var(--border);border-radius:4px">CID #'+(A.cidIdx+1)+'/'+ids.length+'</span>':'';
-    var rotBtn=ids.length>1?'<button class="btn btn-xs btn-ghost" onclick="rotateClientId()" title="Ganti ke Client ID berikutnya">â Ganti CID</button>':'';
+    var rotBtn=ids.length>1?'<button class="btn btn-xs btn-ghost" onclick="rotateClientId()" title="Ganti ke Client ID berikutnya">⇄ Ganti CID</button>':'';
     r.innerHTML=
       '<span style="font-size:12px;color:var(--t3)"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:5px;vertical-align:middle"></span>'+esc(A.active?A.active.name:'')+'</span>'+
       tokenRemainingLabel()+' '+cidInfo+rotBtn+
-      '<button class="btn btn-sm btn-ghost" onclick="refresh()">â»</button>'+
+      '<button class="btn btn-sm btn-ghost" onclick="refresh()">↻</button>'+
       cfgBtn+
       '<button class="btn btn-sm btn-ghost" onclick="signOut()">Sign Out</button>';
   }else{
@@ -849,7 +849,7 @@ setInterval(function(){
     if(ms>0&&ms<5*60000&&!A._warned){
       A._warned=true;
       var ids=getClientIds();
-      if(ids.length>1)toast('Token hampir habis â siap otomatis ganti Client ID','inf');
+      if(ids.length>1)toast('Token hampir habis — siap otomatis ganti Client ID','inf');
       else toast('Token habis dalam <5 menit, siap-siap Sign In ulang','inf');
     }
     // Auto-rotate & re-sign when expired
@@ -858,10 +858,10 @@ setInterval(function(){
       var ids=getClientIds();
       if(ids.length>1){
         A.cidIdx=(A.cidIdx+1)%ids.length;
-        toast('Token expired â otomatis ganti ke Client ID #'+(A.cidIdx+1),'inf');
+        toast('Token expired → otomatis ganti ke Client ID #'+(A.cidIdx+1),'inf');
         signIn(A.active,A.cidIdx);
       }else{
-        toast('Token expired â silakan Sign In ulang','inf');
+        toast('Token expired — silakan Sign In ulang','inf');
         renderHeader();
       }
     }
@@ -874,7 +874,7 @@ function renderChBar(){
   var chips=A.channels.map(function(ch){
     var act=A.active&&A.active.id===ch.id;
     return'<span class="ch-chip'+(act?' active':'')+'"'+(!act?' style="border-left:3px solid '+esc(ch.color)+'"':'')+' onclick="switchCh(window._chm[\''+ch.id+'\'])">'+
-      esc(ch.name)+'<span class="ch-del" onclick="event.stopPropagation();delChannel(\''+ch.id+'\')">Ã</span></span>';
+      esc(ch.name)+'<span class="ch-del" onclick="event.stopPropagation();delChannel(\''+ch.id+'\')">×</span></span>';
   }).join('');
   return'<div class="ch-bar"><span class="ch-label">Channel:</span><div class="ch-chips">'+chips+'</div><button class="btn-add-ch" onclick="A.modal=\'addch\';render()">+ Tambah</button></div>';
 }
@@ -894,30 +894,30 @@ function renderSetup(){
     '</div>';
     return h;
   }
-  // No config yet â show two paths
+  // No config yet — show two paths
   h+='<div class="setup-wrap"><div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;box-shadow:var(--sh)">'+
-  '<h2>ð¬ Setup YouTube Scheduler</h2>'+
+  '<h2>🎬 Setup YouTube Scheduler</h2>'+
   '<p class="setup-intro">Hubungkan channel YouTube-mu. Gratis, semua berjalan di browser.</p>'+
 
-  // PATH A â recommended: save to GitHub
+  // PATH A — recommended: save to GitHub
   '<div style="border:2px solid var(--red);border-radius:var(--r2);padding:14px;margin-bottom:12px">'+
-  '<div style="font-size:13px;font-weight:700;margin-bottom:4px">ð Cara Disarankan â Simpan ke GitHub</div>'+
+  '<div style="font-size:13px;font-weight:700;margin-bottom:4px">🚀 Cara Disarankan — Simpan ke GitHub</div>'+
   '<div style="font-size:12px;color:var(--t2);margin-bottom:10px;line-height:1.55">Config tersimpan di file GitHub-mu. Buka dari browser/device apapun langsung jalan tanpa setup ulang.</div>'+
-  '<button class="btn btn-red btn-sm" onclick="A.modal=\'cfg\';render()">âï¸ Setup & Simpan ke GitHub</button>'+
+  '<button class="btn btn-red btn-sm" onclick="A.modal=\'cfg\';render()">⚙️ Setup & Simpan ke GitHub</button>'+
   '</div>'+
 
-  // PATH B â manual
+  // PATH B — manual
   '<div style="border:1px solid var(--border);border-radius:var(--r2);padding:14px">'+
-  '<div style="font-size:13px;font-weight:700;margin-bottom:4px">ð± Setup Manual â Hanya Browser Ini</div>'+
+  '<div style="font-size:13px;font-weight:700;margin-bottom:4px">📱 Setup Manual — Hanya Browser Ini</div>'+
   '<div style="font-size:12px;color:var(--t2);margin-bottom:10px;line-height:1.55">Config disimpan di browser ini saja. Ganti browser atau device perlu setup ulang.</div>'+
   '<ul class="steps" style="margin-bottom:12px">'+
-  '<li><div class="sn">1</div><div>Buka <a href="https://console.cloud.google.com" target="_blank">Google Cloud Console</a> â buat project â enable <b>YouTube Data API v3</b></div></li>'+
-  '<li><div class="sn">2</div><div><b>Credentials</b> â OAuth 2.0 Client ID â Web Application â tambahkan URL hosting di Authorized Origins</div></li>'+
-  '<li><div class="sn">3</div><div><b>OAuth consent screen</b> â Test users â tambahkan Gmail-mu</div></li>'+
+  '<li><div class="sn">1</div><div>Buka <a href="https://console.cloud.google.com" target="_blank">Google Cloud Console</a> → buat project → enable <b>YouTube Data API v3</b></div></li>'+
+  '<li><div class="sn">2</div><div><b>Credentials</b> → OAuth 2.0 Client ID → Web Application → tambahkan URL hosting di Authorized Origins</div></li>'+
+  '<li><div class="sn">3</div><div><b>OAuth consent screen</b> → Test users → tambahkan Gmail-mu</div></li>'+
   '</ul>'+
   '<div class="fg"><label>Nama Channel</label><input id="s-name" type="text" placeholder="Channel Utama"></div>'+
   '<div class="fg"><label>OAuth Client ID</label><input id="s-cid" type="text" placeholder="xxxxxxxx.apps.googleusercontent.com"></div>'+
-  '<button class="btn btn-sm" onclick="setupFirst()">Hubungkan â</button>'+
+  '<button class="btn btn-sm" onclick="setupFirst()">Hubungkan →</button>'+
   '</div>'+
 
   '</div></div>';
@@ -947,14 +947,14 @@ function renderPerVideo(){
   var hiddenCount=Object.keys(A.hidden).length;
   var h='<div class="filters">'+
     '<button class="chip'+(A.filter==='all'?' active':'')+'" onclick="A.filter=\'all\';render()">Semua ('+d.length+')</button>'+
-    '<button class="chip'+(A.filter==='scheduled'?' active':'')+'" onclick="A.filter=\'scheduled\';render()">â Terjadwal ('+sc+')</button>'+
+    '<button class="chip'+(A.filter==='scheduled'?' active':'')+'" onclick="A.filter=\'scheduled\';render()">✓ Terjadwal ('+sc+')</button>'+
     '<button class="chip'+(A.filter==='unscheduled'?' active':'')+'" onclick="A.filter=\'unscheduled\';render()">Draft ('+(d.length-sc)+')</button>'+
     (hiddenCount?'<button class="chip" onclick="A.showHidden=!A.showHidden;render()" style="margin-left:auto;font-size:11px">'+
-      (A.showHidden?'â²':'â¼')+' Tersembunyi ('+hiddenCount+')</button>':'')+'</div>'+
+      (A.showHidden?'▲':'▼')+' Tersembunyi ('+hiddenCount+')</button>':'')+'</div>'+
     (A.showHidden&&hiddenCount?renderHiddenList():'');
   if(!filtered.length){
     var allCount=A.videos.length;
-    return h+'<div class="empty"><div style="font-size:38px;margin-bottom:8px">ð­</div>'+
+    return h+'<div class="empty"><div style="font-size:38px;margin-bottom:8px">📭</div>'+
       '<p style="font-size:13px">Tidak ada video draft ditemukan.</p>'+
       (allCount>0?'<p style="font-size:12px;color:var(--t3);margin-top:6px">'+allCount+' video terdeteksi dari channel, tapi semua berstatus public.<br>Pastikan video sudah diupload sebagai <b>Private</b> di YouTube Studio.</p>':'<p style="font-size:12px;color:var(--t3);margin-top:6px">Tidak ada video di channel ini.</p>')+
     '</div>';
@@ -964,12 +964,12 @@ function renderPerVideo(){
     var sched=A.scheduled[v.id],isOpen=A.openPanel===v.id;
     var thumb=getThumb(v),title=getTitle(v),existing=sched?utcToLocal(sched):{date:tomorrow(),time:'00:00'};
     h+='<div class="vrow'+(sched?' scheduled':'')+(isOpen?' open':'')+'">';
-    h+=thumb?'<img class="thumb" src="'+esc(thumb.url)+'" alt="" loading="lazy">':'<div class="thumb-ph">â¶</div>';
+    h+=thumb?'<img class="thumb" src="'+esc(thumb.url)+'" alt="" loading="lazy">':'<div class="thumb-ph">▶</div>';
     h+='<div style="min-width:0"><div class="vtitle" title="'+esc(title)+'">'+esc(title)+'</div>'+
-      '<div class="vmeta">'+(sched?'<span class="badge '+(isSoon(sched)?'b-soon':'b-sched')+'">'+(isSoon(sched)?'â° ':'')+esc(fmtDate(sched))+'</span>':'<span class="badge b-draft">ð Draft</span>')+'</div></div>';
+      '<div class="vmeta">'+(sched?'<span class="badge '+(isSoon(sched)?'b-soon':'b-sched')+'">'+(isSoon(sched)?'⏰ ':'')+esc(fmtDate(sched))+'</span>':'<span class="badge b-draft">📝 Draft</span>')+'</div></div>';
     h+='<div class="vactions">';
-    if(sched)h+='<button class="btn-unsched" onclick="doUnschedule(\''+v.id+'\')">â Hapus Jadwal</button>';
-    h+='<button class="btn btn-xs'+(sched?'':' btn-red')+'" onclick="openPanel(\''+v.id+'\')">'+(isOpen?'â Tutup':(sched?'â Ubah':'ð Jadwalkan'))+'</button>';
+    if(sched)h+='<button class="btn-unsched" onclick="doUnschedule(\''+v.id+'\')">✕ Hapus Jadwal</button>';
+    h+='<button class="btn btn-xs'+(sched?'':' btn-red')+'" onclick="openPanel(\''+v.id+'\')">'+(isOpen?'✕ Tutup':(sched?'✏ Ubah':'📅 Jadwalkan'))+'</button>';
     h+='</div></div>';
     if(isOpen){
       h+='<div class="ipanel">';
@@ -999,9 +999,9 @@ function renderBulk(){
   // Sub-tab bar
   var h='<div style="display:flex;gap:0;margin-bottom:1.25rem;border-bottom:1px solid var(--border)">';
   h+='<button class="tab'+(b.subTab==='unsched'?' active':'')+'" onclick="A.bulk.subTab=\'unsched\';render()">'+
-    'ð Belum Dijadwalkan <span style="background:var(--orange-bg);color:var(--orange);font-size:10px;font-weight:700;padding:1px 6px;border-radius:10px;margin-left:4px">'+unscheduled.length+'</span></button>';
+    '📋 Belum Dijadwalkan <span style="background:var(--orange-bg);color:var(--orange);font-size:10px;font-weight:700;padding:1px 6px;border-radius:10px;margin-left:4px">'+unscheduled.length+'</span></button>';
   h+='<button class="tab'+(b.subTab==='sched'?' active':'')+'" onclick="A.bulk.subTab=\'sched\';render()">'+
-    'â Sudah Terjadwal <span style="background:var(--green-bg);color:var(--green);font-size:10px;font-weight:700;padding:1px 6px;border-radius:10px;margin-left:4px">'+scheduled.length+'</span></button>';
+    '✅ Sudah Terjadwal <span style="background:var(--green-bg);color:var(--green);font-size:10px;font-weight:700;padding:1px 6px;border-radius:10px;margin-left:4px">'+scheduled.length+'</span></button>';
   h+='</div>';
 
   if(b.subTab==='sched'){
@@ -1015,12 +1015,12 @@ function renderBulk(){
 function renderBulkScheduled(scheduled){
   var h='';
   if(!scheduled.length){
-    return'<div class="empty"><div style="font-size:38px;margin-bottom:8px">ð­</div><p style="font-size:13px">Belum ada video yang terjadwal.</p></div>';
+    return'<div class="empty"><div style="font-size:38px;margin-bottom:8px">📭</div><p style="font-size:13px">Belum ada video yang terjadwal.</p></div>';
   }
 
   // Summary info
   h+='<div class="info-green" style="margin-bottom:12px">'+
-    'â <b>'+scheduled.length+' video</b> sudah terjadwal. Klik <b>Ubah</b> untuk mengganti tanggal, atau <b>Hapus</b> untuk membatalkan jadwal.'+
+    '✅ <b>'+scheduled.length+' video</b> sudah terjadwal. Klik <b>Ubah</b> untuk mengganti tanggal, atau <b>Hapus</b> untuk membatalkan jadwal.'+
   '</div>';
 
   h+='<div style="overflow-x:auto"><table class="ptable" style="width:100%">';
@@ -1035,14 +1035,14 @@ function renderBulkScheduled(scheduled){
     h+='<td class="pnum">'+(i+1)+'</td>';
     h+='<td style="vertical-align:middle">';
     h+='<div style="display:flex;align-items:center;gap:8px">';
-    h+=(thumb?'<img src="'+esc(thumb.url)+'" style="width:56px;height:32px;object-fit:cover;border-radius:3px;flex-shrink:0" loading="lazy">':'<div style="width:56px;height:32px;background:var(--hover);border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0">â¶</div>');
+    h+=(thumb?'<img src="'+esc(thumb.url)+'" style="width:56px;height:32px;object-fit:cover;border-radius:3px;flex-shrink:0" loading="lazy">':'<div style="width:56px;height:32px;background:var(--hover);border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0">▶</div>');
     h+='<span class="ptitle" style="max-width:180px" title="'+esc(title)+'">'+esc(title)+'</span>';
     h+='</div></td>';
-    h+='<td><span class="badge '+(isSn?'b-soon':'b-sched')+'" style="font-size:11px">'+(isSn?'â° ':'')+esc(dateLabel)+'</span></td>';
+    h+='<td><span class="badge '+(isSn?'b-soon':'b-sched')+'" style="font-size:11px">'+(isSn?'⏰ ':'')+esc(dateLabel)+'</span></td>';
     h+='<td>';
     h+='<div style="display:flex;gap:4px">';
-    h+='<button class="btn btn-xs" onclick="openPanel(\''+v.id+'\');A.tab=\'list\';render()" title="Ubah jadwal">â</button>';
-    h+='<button class="btn btn-xs" style="color:var(--red)" onclick="doUnschedule(\''+v.id+'\')" title="Hapus jadwal">â</button>';
+    h+='<button class="btn btn-xs" onclick="openPanel(\''+v.id+'\');A.tab=\'list\';render()" title="Ubah jadwal">✏</button>';
+    h+='<button class="btn btn-xs" style="color:var(--red)" onclick="doUnschedule(\''+v.id+'\')" title="Hapus jadwal">✕</button>';
     h+='</div>';
     h+='</td>';
     h+='</tr>';
@@ -1051,7 +1051,7 @@ function renderBulkScheduled(scheduled){
 
   // Bulk unschedule all
   h+='<div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);display:flex;justify-content:flex-end">';
-  h+='<button class="btn btn-sm" style="color:var(--red);border-color:var(--red-b)" onclick="confirmUnscheduleAll()">â Hapus Semua Jadwal</button>';
+  h+='<button class="btn btn-sm" style="color:var(--red);border-color:var(--red-b)" onclick="confirmUnscheduleAll()">✕ Hapus Semua Jadwal</button>';
   h+='</div>';
   return h;
 }
@@ -1062,14 +1062,14 @@ function renderBulkUnsched(unscheduled,b){
 
   // LEFT: settings
   var left='<div class="panel">';
-  left+='<div class="panel-head">âï¸ Pengaturan Jadwal Massal</div>';
+  left+='<div class="panel-head">⚙️ Pengaturan Jadwal Massal</div>';
   left+='<div class="panel-body">';
   left+='<div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--t3);margin-bottom:8px">Mode Penjadwalan</div>';
   left+='<div class="mode-opts">';
   left+='<label class="mode-opt'+(b.mode==='interval'?' selected':'')+'"><input type="radio" name="bmode" value="interval" onchange="setMode(\'interval\')" '+(b.mode==='interval'?'checked':'')+'>'+
-    '<div class="mode-opt-text"><strong>ð Interval Otomatis</strong><span>1 video per N hari dari tanggal mulai</span></div></label>';
+    '<div class="mode-opt-text"><strong>📅 Interval Otomatis</strong><span>1 video per N hari dari tanggal mulai</span></div></label>';
   left+='<label class="mode-opt'+(b.mode==='custom'?' selected':'')+'"><input type="radio" name="bmode" value="custom" onchange="setMode(\'custom\')" '+(b.mode==='custom'?'checked':'')+'>'+
-    '<div class="mode-opt-text"><strong>ð Pilih Tanggal Sendiri</strong><span>Tentukan tanggal berbeda untuk tiap video</span></div></label>';
+    '<div class="mode-opt-text"><strong>🗓 Pilih Tanggal Sendiri</strong><span>Tentukan tanggal berbeda untuk tiap video</span></div></label>';
   left+='</div>';
   if(b.mode==='interval'){
     left+='<div class="fg"><label>Tanggal Mulai</label><input type="date" id="b-start" min="'+today()+'" value="'+esc(b.startDate||tomorrow())+'" oninput="A.bulk.startDate=this.value;render()"></div>';
@@ -1082,21 +1082,21 @@ function renderBulkUnsched(unscheduled,b){
       '<button class="btn btn-xs" onclick="setInterval2(parseInt(val(\'b-custn\'))||1)">OK</button></div>';
     left+='</div>';
   }
-  left+='<div class="fg" style="margin-top:12px"><label>Jam Publish â '+tzLabel()+' (waktu lokal)</label><input type="time" id="b-time" value="'+esc(b.time)+'" oninput="A.bulk.time=this.value"></div>';
+  left+='<div class="fg" style="margin-top:12px"><label>Jam Publish — '+tzLabel()+' (waktu lokal)</label><input type="time" id="b-time" value="'+esc(b.time)+'" oninput="A.bulk.time=this.value"></div>';
   left+='</div></div>';
 
   // RIGHT: video selection + preview
   var right='<div>';
   right+='<div class="panel" style="margin-bottom:12px">';
-  right+='<div class="panel-head">ð Pilih Video yang Akan Dijadwalkan '+
+  right+='<div class="panel-head">📋 Pilih Video yang Akan Dijadwalkan '+
     '<button class="btn btn-xs btn-ghost" onclick="selectAllBulk()">'+(selCount===unscheduled.length&&unscheduled.length>0?'Batal Semua':'Pilih Semua')+'</button></div>';
   right+='<div class="panel-body" style="padding:10px">';
 
   if(!unscheduled.length){
-    right+='<div class="empty" style="padding:1.5rem"><p style="font-size:13px">Semua draft sudah terjadwal! ð</p>'+
+    right+='<div class="empty" style="padding:1.5rem"><p style="font-size:13px">Semua draft sudah terjadwal! 🎉</p>'+
       '<p style="font-size:12px;color:var(--t3);margin-top:6px">Lihat tab <b>Sudah Terjadwal</b> untuk kelola jadwal yang ada.</p></div>';
   }else{
-    right+='<div class="info-blue" style="font-size:11px;margin-bottom:8px">ð¡ Hanya video <b>belum dijadwalkan</b> yang tampil di sini. Urutan = urutan tanggal publish. Atur dengan ââ.</div>';
+    right+='<div class="info-blue" style="font-size:11px;margin-bottom:8px">💡 Hanya video <b>belum dijadwalkan</b> yang tampil di sini. Urutan = urutan tanggal publish. Atur dengan ↑↓.</div>';
     right+='<div class="sel-list">';
     var selSet=new Set(b.selected);
     // Only show unscheduled videos
@@ -1111,13 +1111,13 @@ function renderBulkUnsched(unscheduled,b){
       var posInSel=b.selected.indexOf(v.id);
       right+='<div class="sel-row'+(checked?' checked':'')+'" onclick="toggleBulkSel(\''+v.id+'\')">';
       right+='<input type="checkbox" '+(checked?'checked':'')+' onclick="event.stopPropagation();toggleBulkSel(\''+v.id+'\')">';
-      right+=(thumb?'<img class="sthumb" src="'+esc(thumb.url)+'" alt="" loading="lazy">':'<div class="sthumb-ph">â¶</div>');
+      right+=(thumb?'<img class="sthumb" src="'+esc(thumb.url)+'" alt="" loading="lazy">':'<div class="sthumb-ph">▶</div>');
       right+='<span class="stitle" title="'+esc(title)+'">'+esc(title)+'</span>';
       if(checked){
         right+='<span style="font-size:10px;font-weight:700;color:var(--red);min-width:16px;text-align:center">#'+(posInSel+1)+'</span>';
         right+='<div class="reorder" onclick="event.stopPropagation()">'+
-          '<button onclick="moveUp(\''+v.id+'\')" '+(posInSel===0?'disabled':'')+'>â²</button>'+
-          '<button onclick="moveDown(\''+v.id+'\')" '+(posInSel===b.selected.length-1?'disabled':'')+'>â¼</button>'+
+          '<button onclick="moveUp(\''+v.id+'\')" '+(posInSel===0?'disabled':'')+'>▲</button>'+
+          '<button onclick="moveDown(\''+v.id+'\')" '+(posInSel===b.selected.length-1?'disabled':'')+'>▼</button>'+
         '</div>';
       }
       right+='</div>';
@@ -1128,7 +1128,7 @@ function renderBulkUnsched(unscheduled,b){
 
   // Preview panel
   right+='<div class="panel">';
-  right+='<div class="panel-head">ð Preview Jadwal <span style="font-size:11px;color:var(--t3);font-weight:500">'+selCount+' video dipilih</span></div>';
+  right+='<div class="panel-head">👁 Preview Jadwal <span style="font-size:11px;color:var(--t3);font-weight:500">'+selCount+' video dipilih</span></div>';
   right+='<div class="panel-body">';
   if(!selCount){
     right+='<div class="empty" style="padding:1.5rem"><p style="font-size:13px">Pilih video di atas untuk melihat preview.</p></div>';
@@ -1141,7 +1141,7 @@ function renderBulkUnsched(unscheduled,b){
       right+='<tr><td class="pnum">'+(i+1)+'</td><td class="ptitle">'+esc(getTitle(v))+'</td><td class="pdate">'+esc(fmtShort(dateStr))+'</td></tr>';
     });
     right+='</tbody></table></div>';
-    right+='<div class="info-green" style="margin-top:10px;font-size:11px">â '+selCount+' video dijadwalkan mulai <b>'+esc(fmtShort(startVal))+'</b>, setiap <b>'+b.interval+' hari</b>, jam <b>'+(b.time||'00:00')+' '+tzLabel()+'</b></div>';
+    right+='<div class="info-green" style="margin-top:10px;font-size:11px">✓ '+selCount+' video dijadwalkan mulai <b>'+esc(fmtShort(startVal))+'</b>, setiap <b>'+b.interval+' hari</b>, jam <b>'+(b.time||'00:00')+' '+tzLabel()+'</b></div>';
   }else{
     right+='<div style="font-size:11px;color:var(--t2);margin-bottom:8px">Pilih tanggal masing-masing video. Jam: <b id="b-time-label">'+(b.time||'00:00')+'</b> '+tzLabel()+'</div>';
     right+='<div style="overflow-x:auto"><table class="ptable"><thead><tr><th class="pnum">#</th><th>Video</th><th>Tanggal</th></tr></thead><tbody>';
@@ -1157,7 +1157,7 @@ function renderBulkUnsched(unscheduled,b){
   if(selCount>0){
     right+='<div style="padding:12px 16px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:10px">'+
       '<span style="font-size:12px;color:var(--t3)">'+selCount+' video akan dijadwalkan</span>'+
-      '<button class="btn btn-red" id="bulk-apply" onclick="saveBulkValues()">ð Terapkan Jadwal</button>'+
+      '<button class="btn btn-red" id="bulk-apply" onclick="saveBulkValues()">🚀 Terapkan Jadwal</button>'+
     '</div>';
   }
   right+='</div></div>';
@@ -1205,9 +1205,9 @@ function renderCalendar(){
   });
   var td=new Date(),first=new Date(y,m,1),sd=first.getDay(),dim=new Date(y,m+1,0).getDate(),pp=new Date(y,m,0).getDate();
   var h='<div class="cal-nav">'+
-    '<button class="btn btn-sm" onclick="A.calM--;if(A.calM<0){A.calM=11;A.calY--;}render()">â Prev</button>'+
+    '<button class="btn btn-sm" onclick="A.calM--;if(A.calM<0){A.calM=11;A.calY--;}render()">← Prev</button>'+
     '<span class="cal-title">'+MONTHS[m]+' '+y+'</span>'+
-    '<button class="btn btn-sm" onclick="A.calM++;if(A.calM>11){A.calM=0;A.calY++;}render()">Next â</button>'+
+    '<button class="btn btn-sm" onclick="A.calM++;if(A.calM>11){A.calM=0;A.calY++;}render()">Next →</button>'+
   '</div><div class="cal-grid">';
   DAYS.forEach(function(d){h+='<div class="cal-head">'+d+'</div>';});
   for(var i=0;i<42;i++){
@@ -1218,7 +1218,7 @@ function renderCalendar(){
     var isT=!off&&day===td.getDate()&&m===td.getMonth()&&y===td.getFullYear();
     var evs=ev[day]||[];
     h+='<div class="cal-cell'+(off?' dim':'')+(isT?' today':'')+'"><div class="cal-num">'+day+'</div>';
-    evs.slice(0,2).forEach(function(v){var t=getTitle(v);h+='<div class="cal-ev" title="'+esc(t)+'">'+esc(t.length>16?t.slice(0,14)+'â¦':t)+'</div>';});
+    evs.slice(0,2).forEach(function(v){var t=getTitle(v);h+='<div class="cal-ev" title="'+esc(t)+'">'+esc(t.length>16?t.slice(0,14)+'…':t)+'</div>';});
     if(evs.length>2)h+='<div class="cal-more">+' +(evs.length-2)+' lagi</div>';
     h+='</div>';
   }
@@ -1228,9 +1228,9 @@ function renderCalendar(){
 function renderDashboard(){
   var h=renderChBar()+renderStats();
   h+='<div class="tabs">'+
-    '<button class="tab'+(A.tab==='list'?' active':'')+'" onclick="A.tab=\'list\';A.openPanel=null;render()">ð Per Video</button>'+
-    '<button class="tab'+(A.tab==='bulk'?' active':'')+'" onclick="A.tab=\'bulk\';A.openPanel=null;render()">ð Jadwal Massal</button>'+
-    '<button class="tab'+(A.tab==='cal'?' active':'')+'" onclick="A.tab=\'cal\';render()">ð Kalender</button>'+
+    '<button class="tab'+(A.tab==='list'?' active':'')+'" onclick="A.tab=\'list\';A.openPanel=null;render()">📋 Per Video</button>'+
+    '<button class="tab'+(A.tab==='bulk'?' active':'')+'" onclick="A.tab=\'bulk\';A.openPanel=null;render()">🚀 Jadwal Massal</button>'+
+    '<button class="tab'+(A.tab==='cal'?' active':'')+'" onclick="A.tab=\'cal\';render()">📅 Kalender</button>'+
   '</div>';
   if(A.tab==='list')h+=renderPerVideo();
   else if(A.tab==='bulk')h+=renderBulk();
@@ -1241,15 +1241,15 @@ function renderDashboard(){
 function renderAddChModal(){
   var sw=COLORS.map(function(c){return'<div class="cswatch'+(A.newCh.color===c?' sel':'')+'" style="background:'+c+'" onclick="A.newCh.color=\''+c+'\';render()"></div>';}).join('');
   var cidField=getClientIds().length>0
-    ? '<div class="info-blue" style="font-size:12px;margin-bottom:10px">â Menggunakan Client ID dari config file.</div>'
+    ? '<div class="info-blue" style="font-size:12px;margin-bottom:10px">✓ Menggunakan Client ID dari config file.</div>'
     : '<div class="fg"><label>OAuth Client ID</label><input id="nc-cid" type="text" placeholder="xxxxxxxx.apps.googleusercontent.com" value="'+esc(A.newCh.cid)+'"></div>';
   return'<div class="overlay" onclick="if(event.target===this){A.modal=null;render()}">'+
-    '<div class="modal"><h3>â Tambah Channel Baru</h3>'+
+    '<div class="modal"><h3>➕ Tambah Channel Baru</h3>'+
     '<div class="fg"><label>Nama Channel</label><input id="nc-name" type="text" placeholder="Channel Gaming" value="'+esc(A.newCh.name)+'"></div>'+
     cidField+
     '<div class="fg"><label>Warna Label</label><div class="color-row">'+sw+'</div></div>'+
     '<div class="modal-footer"><button class="btn btn-sm" onclick="A.modal=null;render()">Batal</button>'+
-    '<button class="btn btn-red btn-sm" onclick="A.newCh.name=val(\'nc-name\');A.newCh.cid=val(\'nc-cid\')||getClientIds()[0]||\'\';addChannel()">Hubungkan â</button></div>'+
+    '<button class="btn btn-red btn-sm" onclick="A.newCh.name=val(\'nc-name\');A.newCh.cid=val(\'nc-cid\')||getClientIds()[0]||\'\';addChannel()">Hubungkan →</button></div>'+
     '</div></div>';
 }
 
@@ -1265,7 +1265,7 @@ function render(){
   root.innerHTML=h;renderHeader();
 }
 
-// Boot â if CONFIG has clientId and channels, skip setup screen
+// Boot — if CONFIG has clientId and channels, skip setup screen
 A.channels = lsCh();
 if(A.channels.length && getClientIds().length){
   A.step = 'setup'; // show channel selector, not blank setup
