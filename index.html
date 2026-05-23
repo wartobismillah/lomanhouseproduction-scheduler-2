@@ -247,18 +247,13 @@
    âï¸  KONFIGURASI â edit bagian ini, lalu push ke GitHub
    âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
 var CONFIG = {
-  // ── Client ID: bisa 1 atau lebih sebagai cadangan ──────────
   clientIds: [
-    '667127442845-0mm7jpdgppr8tedhcucd14nhcrinnvfb.apps.googleusercontent.com',   // Client ID #1 (utama)
-    '955110688055-jj08d8dkkii6dv3qts8je2r4084hv5o4.apps.googleusercontent.com',   // Client ID #2 (cadangan)
+    '955110688055-jj08d8dkkii6dv3qts8je2r4084hv5o4.apps.googleusercontent.com',   // Client ID #1 (utama)
+    '667127442845-0mm7jpdgppr8tedhcucd14nhcrinnvfb.apps.googleusercontent.com',   // Client ID #2 (cadangan)
     '',   // Client ID #3 (cadangan)
   ],
-
-  // ── Daftar channel kamu ──────────────────────────────────── 
-  // channelId = dari URL YouTube Studio:
-  // studio.youtube.com/channel/UC.............../videos
   channels: [
-    { name: 'bebas', color: '#FF0000', channelId: 'bebas' }
+    { name: 'utama', color: '#FF0000' }
   ]
 };
 /* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
@@ -304,6 +299,7 @@ function lsCh(){
     CONFIG.channels.forEach(function(c){
       var exists=stored.find(function(s){return s.name===c.name});
       if(!exists)stored.unshift({id:'cfg_'+c.name.replace(/\s/g,'_'),name:c.name,cid:cid0,color:c.color||'#FF0000',fromConfig:true});
+      // channelId opsional
       else if(!exists.cid)exists.cid=cid0;
     });
   }
@@ -448,119 +444,64 @@ function renderPickChannel(){
   var stats=ch?ch.statistics||{}:{};
   var thumb=snap.thumbnails&&(snap.thumbnails.medium||snap.thumbnails.default);
   var name=snap.title||'Channel tidak diketahui';
-  var handle=snap.customUrl?snap.customUrl:'';
+  var handle=snap.customUrl||'';
   if(handle&&handle[0]!=='@')handle='@'+handle;
   var subs=stats.subscriberCount?parseInt(stats.subscriberCount).toLocaleString('id-ID')+' subscriber':'';
 
   var h='<div style="max-width:460px;margin:2rem auto">';
   h+='<div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;box-shadow:var(--sh)">';
   h+='<h2 style="font-size:17px;font-weight:700;margin-bottom:4px">Konfirmasi Channel</h2>';
-  var cfgCh=CONFIG.channels&&CONFIG.channels.find(function(c){return A.active&&c.name===A.active.name&&c.channelId;});
-  h+='<p style="font-size:13px;color:var(--t2);margin-bottom:1.25rem;line-height:1.55">'+
-    'Apakah ini channel yang ingin kamu jadwalkan?</p>';
-  if(cfgCh){
-    h+='<div class="info-green" style="margin-bottom:1rem;font-size:12px">'+
-      'â Menggunakan Channel ID dari CONFIG: <code style="font-size:11px;background:var(--bg-secondary);padding:1px 4px;border-radius:3px">'+esc(cfgCh.channelId)+'</code>'+
-    '</div>';
-  }
+  h+='<p style="font-size:13px;color:var(--t2);margin-bottom:1.25rem;line-height:1.55">Apakah ini channel yang benar?</p>';
 
-  // Channel card
   h+='<div style="display:flex;align-items:center;gap:14px;padding:14px;background:var(--hover);border-radius:var(--r2);margin-bottom:1.25rem">';
   if(ch){
-    h+=(thumb?'<img src="'+esc(thumb.url)+'" style="width:56px;height:56px;border-radius:50%;object-fit:cover;flex-shrink:0">':
-      '<div style="width:56px;height:56px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;font-weight:700;flex-shrink:0">'+esc(name[0])+'</div>');
+    h+=(thumb
+      ?'<img src="'+esc(thumb.url)+'" style="width:56px;height:56px;border-radius:50%;object-fit:cover;flex-shrink:0">'
+      :'<div style="width:56px;height:56px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;font-weight:700;flex-shrink:0">'+esc(name[0])+'</div>');
     h+='<div>';
     h+='<div style="font-size:15px;font-weight:700">'+esc(name)+'</div>';
     if(handle)h+='<div style="font-size:12px;color:var(--t3);margin-top:2px">'+esc(handle)+'</div>';
     if(subs)h+='<div style="font-size:12px;color:var(--t3);margin-top:1px">'+esc(subs)+'</div>';
     h+='</div>';
   }else{
-    h+='<div style="font-size:13px;color:var(--t3)">Tidak ada channel ditemukan.</div>';
+    h+='<div style="font-size:13px;color:var(--t3)">Tidak ada channel ditemukan di akun ini.</div>';
   }
   h+='</div>';
 
-  // Action buttons
-  h+='<div style="display:flex;gap:8px">';
-  h+='<button class="btn btn-red" style="flex:1" onclick="confirmYtChannel(0)">â Ya, Lanjutkan</button>';
+  h+='<div style="display:flex;gap:8px;margin-bottom:12px">';
+  h+='<button class="btn btn-red" style="flex:1" onclick="confirmYtChannel(0)">Ya, Lanjutkan</button>';
+  h+='<button class="btn btn-sm" onclick="reloginDifferentChannel()">Ganti Akun</button>';
   h+='</div>';
-
-  // Help: wrong channel
-  h+='<div style="margin-top:14px;padding:12px;background:var(--orange-bg);border:1px solid var(--orange-b);border-radius:var(--r2)">';
-  h+='<div style="font-size:12px;font-weight:700;color:var(--orange);margin-bottom:6px">â  Channel salah?</div>';
-  h+='<div style="font-size:12px;color:var(--t2);line-height:1.6;margin-bottom:8px">'+
-    'Jika channel di atas bukan yang kamu mau, klik tombol di bawah dan <b>pilih identitas YouTube yang berbeda</b> di popup Google.'+
-    '<br><br>Contoh: jika muncul opsi "<b>NamaChannel (YouTube)</b>", pilih itu â bukan akun Gmail.'+
-  '</div>';
-  h+='<button class="btn btn-sm" onclick="reloginDifferentChannel()">ð Ganti Channel / Akun</button>';
-  h+='</div>';
-
+  h+='<p style="font-size:11px;color:var(--t3);line-height:1.6">Channel salah? Klik <b>Ganti Akun</b>, lalu di popup Google pilih opsi berlabel <b>(YouTube)</b>, bukan akun Gmail.</p>';
   h+='</div></div>';
   return h;
 }
 
 async function fetchVideos(){
   try{
-    // Cek apakah ada channelId spesifik di config channel aktif
-    var cfgCh=CONFIG.channels&&CONFIG.channels.find(function(c){
-      return A.active&&c.name===A.active.name&&c.channelId;
-    });
-    var specificChannelId=cfgCh?cfgCh.channelId:(A.ytSelectedChannel?A.ytSelectedChannel.id:null);
-
+    var r1=await fetch('https://www.googleapis.com/youtube/v3/search?part=snippet&forMine=true&type=video&maxResults=50&order=date',
+      {headers:{Authorization:'Bearer '+A.token}});
+    var d1=await r1.json();
+    if(d1.error)throw new Error(d1.error.message);
     var videos=[];
-    if(specificChannelId){
-      // Pakai uploads playlist â lebih akurat untuk channel spesifik
-      var rc=await fetch('https://www.googleapis.com/youtube/v3/channels?part=contentDetails,snippet&id='+specificChannelId,
+    if(d1.items&&d1.items.length){
+      var ids=d1.items.map(function(i){return i.id.videoId}).filter(Boolean).join(',');
+      var r2=await fetch('https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id='+ids,
         {headers:{Authorization:'Bearer '+A.token}});
-      var dc=await rc.json();
-      if(dc.error)throw new Error(dc.error.message);
-      if(!dc.items||!dc.items.length)throw new Error('Channel ID tidak ditemukan. Pastikan channelId di CONFIG benar.');
-      var uploadsId=dc.items[0].contentDetails.relatedPlaylists.uploads;
-      // Ambil video dari uploads playlist
-      var allItems=[],pageToken='';
-      for(var p=0;p<3;p++){
-        var url='https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId='+uploadsId+'&maxResults=50'+(pageToken?'&pageToken='+pageToken:'');
-        var rp=await fetch(url,{headers:{Authorization:'Bearer '+A.token}});
-        var dp=await rp.json();
-        if(dp.error)throw new Error(dp.error.message);
-        allItems=allItems.concat(dp.items||[]);
-        if(!dp.nextPageToken)break;
-        pageToken=dp.nextPageToken;
-      }
-      if(allItems.length){
-        for(var s=0;s<allItems.length;s+=50){
-          var ids=allItems.slice(s,s+50).map(function(i){return i.contentDetails&&i.contentDetails.videoId}).filter(Boolean).join(',');
-          if(!ids)continue;
-          var rv=await fetch('https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id='+ids,{headers:{Authorization:'Bearer '+A.token}});
-          var dv=await rv.json();
-          if(dv.error)throw new Error(dv.error.message);
-          videos=videos.concat(dv.items||[]);
-        }
-      }
-    } else {
-      // Fallback: pakai search forMine (default channel OAuth)
-      var r1=await fetch('https://www.googleapis.com/youtube/v3/search?part=snippet&forMine=true&type=video&maxResults=50&order=date',
-        {headers:{Authorization:'Bearer '+A.token}});
-      var d1=await r1.json();
-      if(d1.error)throw new Error(d1.error.message);
-      if(d1.items&&d1.items.length){
-        var ids=d1.items.map(function(i){return i.id.videoId}).filter(Boolean).join(',');
-        var r2=await fetch('https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id='+ids,{headers:{Authorization:'Bearer '+A.token}});
-        var d2=await r2.json();
-        if(d2.error)throw new Error(d2.error.message);
-        videos=d2.items||[];
-      }
+      var d2=await r2.json();
+      if(d2.error)throw new Error(d2.error.message);
+      videos=d2.items||[];
     }
-
     A.videos=videos;
     A.videos.forEach(function(v){if(v.status&&v.status.publishAt)A.scheduled[v.id]=v.status.publishAt;});
     saveSched();A.step='dashboard';render();
-    toast('â '+videos.length+' video dimuat'+(specificChannelId?' (channel ID spesifik)':''),'ok');
+    toast(videos.length+' video dimuat','ok');
   }catch(e){
     var msg=e.message||'';
-    if(msg.includes('403'))msg='Akses ditolak â pastikan YouTube Data API v3 aktif di Google Cloud';
+    if(msg.includes('403'))msg='Akses ditolak â pastikan YouTube Data API v3 aktif';
     else if(msg.includes('401'))msg='Token tidak valid â coba Sign In ulang';
     else if(msg.includes('quota'))msg='Quota API habis â coba lagi besok atau ganti Client ID';
-    toast('Gagal memuat: '+msg,'err');
+    toast('Gagal: '+msg,'err');
     A.step='pick_channel';render();
   }
 }
